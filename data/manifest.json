@@ -1,14 +1,14 @@
 {
   "changes" : {
-    "bytes" : 653274,
-    "sha256" : "b0251c4756980b35ac94f00ce1528a6dde00b5ecf0717860feaf8b76099855a9",
-    "url" : "https://github.com/Logarex/Pylo/releases/download/anfr-2026-12-03-47127016336/changes.json"
+    "bytes" : 121,
+    "sha256" : "17e1e35bde284ae5328eacf2aa14f32ace5cb77af67457990902813045fa9255",
+    "url" : "https://github.com/Logarex/Pylo/releases/download/anfr-2026-12-06-47628302135/changes.json"
   },
-  "compressedBytes" : 67531888,
+  "compressedBytes" : 67734097,
   "schemaVersion" : 2,
-  "sha256" : "2016a51c6addb2c327613c32c169ea0653bd66e4c8fb5cf472987e0a92732098",
+  "sha256" : "0c1415bccceeb9e3403b5d161ca2e51d27f0016539ef2b12dc77907c53c33c80",
   "sourceDate" : "2026-12-03",
-  "sourceVersion" : "afc525a0-2b78-4f17-bf7d-4ffb687f7078:2026-12-03T14:27:43.041000+00:00|c20f4eb5-279c-455c-8b49-b56633d27f62:2026-11-06T08:30:15.139000+00:00",
-  "uncompressedBytes" : 352501760,
-  "url" : "https://github.com/Logarex/Pylo/releases/download/anfr-2026-12-03-47127016336/antennas.sqlite.gz"
+  "sourceVersion" : "afc525a0-2b78-4f17-bf7d-4ffb687f7078:2026-12-03T14:27:43.041000+00:00|f4d6bd69-9cef-497f-9440-9d18ff4288b2:2026-12-06T08:30:24.142000+00:00",
+  "uncompressedBytes" : 352702464,
+  "url" : "https://github.com/Logarex/Pylo/releases/download/anfr-2026-12-06-47628302135/antennas.sqlite.gz"
 }
